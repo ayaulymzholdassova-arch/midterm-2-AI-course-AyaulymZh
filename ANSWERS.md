@@ -10,7 +10,7 @@ Fingerprint: 22176568
 
 ## AI-use declaration
 
-I used Claude. It helped me compute numbers in Part 1 and Part 3 with Python using the README formulas, applied the harness rules and suggested the incidents and rule changes. I wrote 1e, the CFO memo and the Part 3 "Why" lines myself from its drafts, checked everything and take responsibility for it.
+I used Claude. It helped me compute numbers in Part 1 and Part 3 with Python using the README formulas and suggested the incidents and rule changes. I wrote 1e, the CFO memo and the Part 3 "Why" lines myself from its drafts, checked everything and take responsibility for it.
 
 ## Part 1: Agent or workflow?
 
